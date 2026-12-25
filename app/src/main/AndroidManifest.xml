@@ -1,1 +1,15 @@
-xml
+xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.chatgptcontrol">
+
+    android:label="ChatGPT Control"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+        
+        android:name=".MainActivity"
+            android:exported="true">
+            
+            action android:name="android.intent.action.MAIN" />
+        
+            category android:name="android.intent.category.LAUNCHER" />
+        /intent-filter>
+    /activity>
+/manifest>
